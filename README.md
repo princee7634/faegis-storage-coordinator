@@ -1,0 +1,1 @@
+# faegis-storage-coordinator
